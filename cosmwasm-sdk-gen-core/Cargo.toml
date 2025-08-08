@@ -1,0 +1,26 @@
+[package]
+name = "cosmwasm-sdk-gen-core"
+version = "0.1.0"
+edition = "2021"
+description = "Core code generation logic for CosmWasm SDK generator"
+license = "MIT"
+
+[dependencies]
+proc-macro2 = { workspace = true }
+quote = { workspace = true }
+syn = { workspace = true }
+cosmwasm-std = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+async-trait = "0.1"
+toml = "0.8"
+
+# Additional dependencies for code generation
+heck = "0.5"
+prettyplease = "0.2"
+
+[dev-dependencies]
+tokio-test = "0.4"

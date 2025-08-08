@@ -1,0 +1,23 @@
+[package]
+name = "cosmwasm-sdk-gen"
+version = "0.1.0"
+edition = "2021"
+description = "Procedural macros for generating CosmWasm SDKs with on-chain integration testing"
+license = "MIT"
+keywords = ["cosmwasm", "blockchain", "sdk", "testing", "macro"]
+categories = ["development-tools", "web-programming"]
+
+[lib]
+proc-macro = true
+
+[dependencies]
+cosmwasm-sdk-gen-core = { path = "../cosmwasm-sdk-gen-core" }
+proc-macro2 = { workspace = true }
+quote = { workspace = true }
+syn = { workspace = true }
+cosmwasm-std = { workspace = true }
+serde = { workspace = true }
+
+[dev-dependencies]
+tokio-test = "0.4"
+trybuild = "1.0"

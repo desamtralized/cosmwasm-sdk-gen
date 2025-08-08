@@ -1,0 +1,28 @@
+# Network Configuration for Simple DEX Example
+#
+# This file defines network configurations for different environments.
+# Copy this to your project's config directory and modify as needed.
+
+[networks.testnet]
+network_name = "testnet"
+chain_id = "mantra-dukong-1"
+rpc_url = "https://rpc.dukong.mantrachain.io"
+gas_price = "0.01uom"
+gas_adjustment = 1.5
+native_denom = "uom"
+
+[networks.mainnet]
+network_name = "mainnet"
+chain_id = "mantra-1" 
+rpc_url = "https://rpc.mantrachain.io"
+gas_price = "0.01uom"
+gas_adjustment = 1.3
+native_denom = "uom"
+
+[networks.local]
+network_name = "local"
+chain_id = "testing"
+rpc_url = "http://localhost:26657"
+gas_price = "0.025stake"
+gas_adjustment = 1.5
+native_denom = "stake"

@@ -1,0 +1,19 @@
+# Contract Addresses Configuration
+#
+# Define contract addresses for each network environment.
+# Update these with your deployed contract addresses.
+
+[networks.testnet]
+pool_manager = { address = "mantra1pool_manager_address_here", code_id = 123 }
+farm_manager = { address = "mantra1farm_manager_address_here", code_id = 124 }
+fee_collector = { address = "mantra1fee_collector_address_here", code_id = 125 }
+
+[networks.mainnet]
+pool_manager = { address = "mantra1mainnet_pool_manager_here", code_id = 456 }
+farm_manager = { address = "mantra1mainnet_farm_manager_here", code_id = 457 }
+fee_collector = { address = "mantra1mainnet_fee_collector_here", code_id = 458 }
+
+[networks.local]
+pool_manager = { address = "cosmos1pool_manager_local_here", code_id = 1 }
+farm_manager = { address = "cosmos1farm_manager_local_here", code_id = 2 }
+fee_collector = { address = "cosmos1fee_collector_local_here", code_id = 3 }

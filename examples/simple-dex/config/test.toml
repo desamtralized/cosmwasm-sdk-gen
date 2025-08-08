@@ -1,0 +1,41 @@
+# Test Configuration for Simple DEX Example
+#
+# Configure test environment settings, wallets, and tokens.
+
+[test]
+# Which network to use for testing
+network = "testnet"
+
+# Whether to execute write operations in tests (create pools, swap, etc.)
+# Set to false for read-only tests, true for full integration tests
+execute_writes = false
+
+# Test wallets (mnemonics for testing - never use in production)
+[wallets]
+primary = "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about"
+secondary = "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon"
+
+# Test token configurations
+[tokens.om]
+name = "OM Token"
+symbol = "OM"
+decimals = 6
+denom = "uom"
+
+[tokens.usdc]
+name = "USD Coin"
+symbol = "USDC" 
+decimals = 6
+denom = "uusdc"
+
+[tokens.usdt]
+name = "Tether USD"
+symbol = "USDT"
+decimals = 6
+denom = "uusdt"
+
+[tokens.atom]
+name = "Cosmos Hub Atom"
+symbol = "ATOM"
+decimals = 6
+denom = "ibc/C4CFF46FD6DE35CA4CF4CE031E643C8FDC9BA4B99AE598E9B0ED98FE3A2319F9"
